@@ -174,7 +174,7 @@ O projeto segue uma arquitetura de microserviços com service discovery centrali
 
 | Método | Endpoint | Descrição |
 |--------|----------|-----------|
-| GET | `/api/notifications` | Lista notificações |
+| POST | `/api/notifications` | Lista notificações |
 
 
 ## 🔧 Variáveis de Ambiente
